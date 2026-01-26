@@ -1,0 +1,8 @@
+{
+  "name": "Psikolog İlayda Çitil - Randevu & Destek",
+  "description": "Modern online therapy appointment system with an integrated AI assistant for mental health inquiries and session selection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
